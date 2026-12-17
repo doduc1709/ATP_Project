@@ -1,0 +1,74 @@
+{
+    "CatBoost_baseline": {
+        "accuracy": 0.6819,
+        "auc": 0.75,
+        "f1": 0.686,
+        "log_loss": 0.5909,
+        "brier_score": 0.2029
+    },
+    "LightGBM_baseline": {
+        "accuracy": 0.6802,
+        "auc": 0.7479,
+        "f1": 0.6822,
+        "log_loss": 0.5936,
+        "brier_score": 0.204
+    },
+    "XGBoost_baseline": {
+        "accuracy": 0.6626,
+        "auc": 0.7246,
+        "f1": 0.6653,
+        "log_loss": 0.6311,
+        "brier_score": 0.2167
+    },
+    "RandomForest_baseline": {
+        "accuracy": 0.6777,
+        "auc": 0.7436,
+        "f1": 0.6765,
+        "log_loss": 0.5969,
+        "brier_score": 0.2054
+    },
+    "CatBoost_tuned": {
+        "accuracy": 0.687,
+        "auc": 0.7557,
+        "f1": 0.6909,
+        "log_loss": 0.5854,
+        "brier_score": 0.2006
+    },
+    "LightGBM_tuned": {
+        "accuracy": 0.6843,
+        "auc": 0.7542,
+        "f1": 0.685,
+        "log_loss": 0.5863,
+        "brier_score": 0.2011
+    },
+    "XGBoost_tuned": {
+        "accuracy": 0.6846,
+        "auc": 0.7554,
+        "f1": 0.6865,
+        "log_loss": 0.5851,
+        "brier_score": 0.2007
+    },
+    "RandomForest_tuned": {
+        "accuracy": 0.6836,
+        "auc": 0.753,
+        "f1": 0.6854,
+        "log_loss": 0.5875,
+        "brier_score": 0.2016
+    },
+    "Baseline_HigherRank": {
+        "accuracy": 0.6504,
+        "auc": 0.6951,
+        "f1": 0.6514,
+        "log_loss": 0.9176,
+        "brier_score": 0.2645,
+        "note": "Evaluated on 28014/32168 rows"
+    },
+    "Baseline_FollowOdds": {
+        "accuracy": 0.678,
+        "auc": 0.739,
+        "f1": 0.6744,
+        "log_loss": 0.5994,
+        "brier_score": 0.2068,
+        "note": "Evaluated on 2006/32168 rows with valid odds"
+    }
+}

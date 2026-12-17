@@ -1,0 +1,221 @@
+{
+  "analysis": "Overfitting / Underfitting Analysis",
+  "train_val_test_gap": {
+    "CatBoost_baseline": {
+      "train_auc": 0.756,
+      "val_auc": 0.7539,
+      "test_auc": 0.75,
+      "train_acc": 0.6843,
+      "val_acc": 0.6833,
+      "test_acc": 0.6819,
+      "auc_gap_train_test": 0.006,
+      "diagnosis": "GOOD FIT ✓"
+    },
+    "LightGBM_baseline": {
+      "train_auc": 0.7929,
+      "val_auc": 0.7505,
+      "test_auc": 0.7479,
+      "train_acc": 0.7131,
+      "val_acc": 0.6814,
+      "test_acc": 0.6802,
+      "auc_gap_train_test": 0.045,
+      "diagnosis": "GOOD FIT ✓"
+    },
+    "CatBoost_tuned": {
+      "train_auc": 0.7511,
+      "val_auc": 0.766,
+      "test_auc": 0.7557,
+      "train_acc": 0.6805,
+      "val_acc": 0.6922,
+      "test_acc": 0.687,
+      "auc_gap_train_test": -0.0045,
+      "diagnosis": "GOOD FIT ✓"
+    },
+    "LightGBM_tuned": {
+      "train_auc": 0.7714,
+      "val_auc": 0.7808,
+      "test_auc": 0.7542,
+      "train_acc": 0.6978,
+      "val_acc": 0.7049,
+      "test_acc": 0.6843,
+      "auc_gap_train_test": 0.0173,
+      "diagnosis": "GOOD FIT ✓"
+    },
+    "XGBoost_tuned": {
+      "train_auc": 0.7612,
+      "val_auc": 0.7723,
+      "test_auc": 0.7554,
+      "train_acc": 0.6891,
+      "val_acc": 0.6978,
+      "test_acc": 0.6846,
+      "auc_gap_train_test": 0.0059,
+      "diagnosis": "GOOD FIT ✓"
+    },
+    "RandomForest_tuned": {
+      "train_auc": 0.7439,
+      "val_auc": 0.7592,
+      "test_auc": 0.753,
+      "train_acc": 0.6756,
+      "val_acc": 0.6863,
+      "test_acc": 0.6836,
+      "auc_gap_train_test": -0.0091,
+      "diagnosis": "GOOD FIT ✓"
+    }
+  },
+  "learning_curves": {
+    "LightGBM": {
+      "train_aucs": [
+        0.9323,
+        0.8693,
+        0.8413,
+        0.827,
+        0.8161,
+        0.8097,
+        0.8017,
+        0.7962,
+        0.7913,
+        0.7896
+      ],
+      "val_aucs": [
+        0.7234,
+        0.7375,
+        0.7411,
+        0.7456,
+        0.7472,
+        0.7493,
+        0.7491,
+        0.7501,
+        0.7504,
+        0.7512
+      ],
+      "sizes": [
+        9191,
+        18382,
+        27573,
+        36765,
+        45956,
+        55147,
+        64339,
+        73530,
+        82721,
+        91913
+      ]
+    }
+  },
+  "validation_curves": {
+    "max_depth": {
+      "param_values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "train_aucs": [
+        0.7421,
+        0.7509,
+        0.7637,
+        0.7822,
+        0.7896,
+        0.7926,
+        0.7932,
+        0.7937,
+        0.7935
+      ],
+      "val_aucs": [
+        0.7505,
+        0.7521,
+        0.7521,
+        0.7518,
+        0.7512,
+        0.7511,
+        0.7506,
+        0.7511,
+        0.751
+      ]
+    },
+    "n_estimators": {
+      "param_values": [
+        50,
+        100,
+        150,
+        200,
+        300,
+        400,
+        500
+      ],
+      "train_aucs": [
+        0.754,
+        0.7687,
+        0.7795,
+        0.7896,
+        0.8071,
+        0.8225,
+        0.8364
+      ],
+      "val_aucs": [
+        0.7511,
+        0.7516,
+        0.7516,
+        0.7512,
+        0.75,
+        0.7488,
+        0.7478
+      ]
+    },
+    "learning_rate": {
+      "param_values": [
+        0.005,
+        0.01,
+        0.02,
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "train_aucs": [
+        0.741,
+        0.7498,
+        0.7637,
+        0.7896,
+        0.8215,
+        0.8663,
+        0.894
+      ],
+      "val_aucs": [
+        0.749,
+        0.7509,
+        0.7515,
+        0.7512,
+        0.7485,
+        0.7396,
+        0.7319
+      ]
+    }
+  },
+  "cv_stability": {
+    "fold_scores": [
+      0.7342,
+      0.7445,
+      0.7336,
+      0.7497,
+      0.7603
+    ],
+    "mean_auc": 0.7445,
+    "std_auc": 0.01,
+    "stability": "STABLE ✓ (std ≤ 0.02)"
+  },
+  "overall_diagnosis": [
+    "CatBoost_baseline: GOOD FIT ✓",
+    "LightGBM_baseline: GOOD FIT ✓",
+    "CatBoost_tuned: GOOD FIT ✓",
+    "LightGBM_tuned: GOOD FIT ✓",
+    "XGBoost_tuned: GOOD FIT ✓",
+    "RandomForest_tuned: GOOD FIT ✓"
+  ],
+  "conclusion": "Phân tích cho thấy mức độ overfitting của các model thông qua: (1) So sánh AUC trên Train/Val/Test — gap nhỏ cho thấy model generalize tốt, (2) Learning curves — nếu Train và Val AUC hội tụ khi tăng data thì model fit tốt, (3) Validation curves — xác định giá trị hyperparameter tối ưu tránh overfitting, (4) CV stability — std thấp cho thấy model ổn định."
+}

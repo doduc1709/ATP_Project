@@ -1,0 +1,8 @@
+{
+  "environment": "Chạy thật (Python 3.12.3, pytest 9.1.1, đầy đủ requirements.txt bao gồm pyarrow/fastparquet/catboost/lightgbm/xgboost/optuna) — KHÔNG phải môi trường giả lập.",
+  "command": "python -m pytest -q",
+  "passed": 56,
+  "failed": 0,
+  "blocked_reason": null,
+  "note": "50 test đơn vị (dữ liệu giả lập nhỏ) + 6 test tích hợp MỚI (tests/test_pipeline_integration.py) chạy trên dữ liệu thật + model production thật — bắt được đúng lớp bug category-vocabulary đã tìm ra trong phiên 16/09/2026. Tất cả 56/56 PASS."
+}

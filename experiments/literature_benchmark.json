@@ -1,0 +1,78 @@
+{
+  "analysis": "Literature Benchmark Comparison",
+  "description": "Đối chiếu theo đúng metric được từng nguồn báo cáo. Không quy đổi Accuracy sang AUC và không sử dụng các giá trị AUC ước tính chưa được nguồn xác nhận trực tiếp.",
+  "our_primary_model": "CatBoost_tuned",
+  "our_auc": 0.7537,
+  "our_accuracy": 0.6849,
+  "literature_entries": [
+    {
+      "author": "Kovalchik (2016)",
+      "title": "Searching for the GOAT of tennis win prediction",
+      "journal": "Journal of Quantitative Analysis in Sports",
+      "year": 2016,
+      "method": "Elo + Logistic Regression",
+      "metric_type": "Accuracy",
+      "metric_value": 0.67,
+      "data": "ATP 1991–2016",
+      "note": "Báo cáo Accuracy; không quy đổi sang AUC."
+    },
+    {
+      "author": "Sipko & Knottenbelt (2015)",
+      "title": "Machine Learning for the Prediction of Professional Tennis Matches",
+      "journal": "Imperial College London Technical Report",
+      "year": 2015,
+      "method": "Logistic Regression + Feature Engineering",
+      "metric_type": "Accuracy",
+      "metric_value": 0.68,
+      "data": "ATP 2005–2014",
+      "note": "Báo cáo Accuracy; không quy đổi sang AUC."
+    },
+    {
+      "author": "Cornman et al. (2017)",
+      "title": "Machine Learning for Professional Tennis Match Prediction and Betting",
+      "journal": "Stanford CS229 Project",
+      "year": 2017,
+      "method": "Neural Network + Random Forest",
+      "metric_type": "AUC",
+      "metric_value": null,
+      "data": "ATP 2000–2016",
+      "note": "Nguồn hiện tại chưa có giá trị AUC đủ chắc chắn để đưa vào so sánh số học."
+    },
+    {
+      "author": "Candila & Palazzo (2020)",
+      "title": "Neural Networks and Betting Strategies for Tennis",
+      "journal": "Risks (MDPI)",
+      "year": 2020,
+      "method": "Gradient Boosting + ANN",
+      "metric_type": "AUC",
+      "metric_value": null,
+      "data": "ATP 2013–2019",
+      "note": "Chưa đưa AUC vào bảng số học nếu nguồn chưa báo cáo trực tiếp cùng định nghĩa."
+    },
+    {
+      "author": "Gorgi et al. (2019)",
+      "title": "Beating the bookies: Leveraging statistics for tennis predictions",
+      "journal": "Annals of Applied Statistics (discussion)",
+      "year": 2019,
+      "method": "Bradley-Terry + Regularized Logistic",
+      "metric_type": "Accuracy",
+      "metric_value": 0.69,
+      "data": "ATP 2000–2018",
+      "note": "Báo cáo Accuracy; không quy đổi sang AUC."
+    },
+    {
+      "author": "Wilkens (2021)",
+      "title": "Sports prediction and betting models in the ML age",
+      "journal": "Journal of Sports Analytics",
+      "year": 2021,
+      "method": "XGBoost + Deep Learning",
+      "metric_type": "AUC",
+      "metric_value": null,
+      "data": "ATP 2010–2020",
+      "note": "Chưa đưa AUC vào bảng số học nếu nguồn chưa báo cáo trực tiếp cùng định nghĩa."
+    }
+  ],
+  "comparison_policy": "Chỉ so sánh cùng metric và cùng định nghĩa; không suy diễn AUC từ Accuracy.",
+  "latex_table": "\\begin{tabular}{lclccc}\n\\hline\nAuthor & Year & Method & Metric & Value & Data \\\n\\hline\nSipko & Knottenbelt (2015) & 2015 & Logistic Regression + Feature Engineering & Accuracy & 0.68 & ATP 2005–2014 \\\nKovalchik (2016) & 2016 & Elo + Logistic Regression & Accuracy & 0.67 & ATP 1991–2016 \\\nCornman et al. (2017) & 2017 & Neural Network + Random Forest & AUC & NR & ATP 2000–2016 \\\nGorgi et al. (2019) & 2019 & Bradley-Terry + Regularized Logistic & Accuracy & 0.69 & ATP 2000–2018 \\\nCandila & Palazzo (2020) & 2020 & Gradient Boosting + ANN & AUC & NR & ATP 2013–2019 \\\nWilkens (2021) & 2021 & XGBoost + Deep Learning & AUC & NR & ATP 2010–2020 \\\n\\textbf{Nhóm nghiên cứu} & 2025 & \\\textbf{CatBoost_tuned} & AUC & \\\textbf{0.7537} & ATP 2020–2025 \\\n\\hline\n\\end{tabular}",
+  "conclusion": "Primary model của nhóm đạt AUC = 0.7537 và Accuracy = 0.6849. Các nghiên cứu được liệt kê có metric và tập dữ liệu khác nhau; vì vậy không nên tuyên bố nhóm ngang tầm hay vượt một nghiên cứu cụ thể chỉ từ các con số này. Literature được dùng để đặt bối cảnh phương pháp và cho thấy cần so sánh cùng metric, cùng định nghĩa và cùng giao thức đánh giá trước khi kết luận hơn/kém."
+}

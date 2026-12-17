@@ -1,0 +1,717 @@
+{
+  "analysis": "Backtest ROI Analysis",
+  "description": "Đánh giá giá trị ứng dụng thực tế của model bằng cách mô phỏng chiến lược đặt cược trên tập test (dữ liệu model chưa thấy). ROI cho biết nếu đặt cược theo dự đoán của model thì lãi/lỗ bao nhiêu. Đây là chỉ số đánh giá bổ sung mang tính minh hoạ, KHÔNG phải khuyến nghị đặt cược — xem roi_ci_95/sample_confidence để đánh giá độ tin cậy trước khi diễn giải bất kỳ con số ROI nào.",
+  "odds_columns_used": [
+    "p1_avg_odds",
+    "p2_avg_odds"
+  ],
+  "n_matches_with_odds": 2016,
+  "n_matches_total": 32168,
+  "odds_coverage_pct": 6.27,
+  "odds_coverage_warning": "True",
+  "results_by_model": {
+    "CatBoost_tuned": {
+      "model": "CatBoost_tuned",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 1063,
+          "wins": 713,
+          "win_rate_pct": 67.07,
+          "total_profit_units": -42.46,
+          "roi_pct": -3.99,
+          "roi_ci_95": {
+            "ci_low": -8.47,
+            "ci_high": 0.41,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 862,
+          "wins": 622,
+          "win_rate_pct": 72.16,
+          "total_profit_units": -5.8,
+          "roi_pct": -0.67,
+          "roi_ci_95": {
+            "ci_low": -4.93,
+            "ci_high": 3.81,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 663,
+          "wins": 499,
+          "win_rate_pct": 75.26,
+          "total_profit_units": -9.65,
+          "roi_pct": -1.46,
+          "roi_ci_95": {
+            "ci_low": -6.22,
+            "ci_high": 3.24,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 487,
+          "wins": 394,
+          "win_rate_pct": 80.9,
+          "total_profit_units": 3.9,
+          "roi_pct": 0.8,
+          "roi_ci_95": {
+            "ci_low": -3.79,
+            "ci_high": 5.13,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 1048,
+          "wins": 556,
+          "win_rate_pct": 53.05,
+          "total_profit_units": -60.46,
+          "roi_pct": -5.77,
+          "roi_ci_95": {
+            "ci_low": -12.92,
+            "ci_high": 1.33,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 411,
+          "wins": 229,
+          "win_rate_pct": 55.72,
+          "total_profit_units": -5.24,
+          "roi_pct": -1.27,
+          "roi_ci_95": {
+            "ci_low": -11.08,
+            "ci_high": 8.68,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 86,
+          "wins": 43,
+          "win_rate_pct": 50.0,
+          "total_profit_units": 0.02,
+          "roi_pct": 0.02,
+          "roi_ci_95": {
+            "ci_low": -21.36,
+            "ci_high": 23.25,
+            "contains_zero": true
+          },
+          "sample_confidence": "Thấp (n<100 — nên thận trọng khi diễn giải)"
+        }
+      ]
+    },
+    "LightGBM_tuned": {
+      "model": "LightGBM_tuned",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 968,
+          "wins": 667,
+          "win_rate_pct": 68.9,
+          "total_profit_units": -33.26,
+          "roi_pct": -3.44,
+          "roi_ci_95": {
+            "ci_low": -7.5,
+            "ci_high": 0.77,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 786,
+          "wins": 566,
+          "win_rate_pct": 72.01,
+          "total_profit_units": -28.54,
+          "roi_pct": -3.63,
+          "roi_ci_95": {
+            "ci_low": -7.94,
+            "ci_high": 0.59,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 605,
+          "wins": 465,
+          "win_rate_pct": 76.86,
+          "total_profit_units": -6.81,
+          "roi_pct": -1.13,
+          "roi_ci_95": {
+            "ci_low": -5.73,
+            "ci_high": 3.23,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 474,
+          "wins": 380,
+          "win_rate_pct": 80.17,
+          "total_profit_units": -2.78,
+          "roi_pct": -0.59,
+          "roi_ci_95": {
+            "ci_low": -5.11,
+            "ci_high": 4.05,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 841,
+          "wins": 447,
+          "win_rate_pct": 53.15,
+          "total_profit_units": -18.37,
+          "roi_pct": -2.18,
+          "roi_ci_95": {
+            "ci_low": -9.98,
+            "ci_high": 6.16,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 196,
+          "wins": 107,
+          "win_rate_pct": 54.59,
+          "total_profit_units": 3.22,
+          "roi_pct": 1.64,
+          "roi_ci_95": {
+            "ci_low": -12.35,
+            "ci_high": 16.51,
+            "contains_zero": true
+          },
+          "sample_confidence": "Trung bình"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 32,
+          "wins": 16,
+          "win_rate_pct": 50.0,
+          "total_profit_units": 0.85,
+          "roi_pct": 2.66,
+          "roi_ci_95": {
+            "ci_low": -32.28,
+            "ci_high": 39.6,
+            "contains_zero": true
+          },
+          "sample_confidence": "Thấp (n<100 — nên thận trọng khi diễn giải)"
+        }
+      ]
+    },
+    "XGBoost_tuned": {
+      "model": "XGBoost_tuned",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 1010,
+          "wins": 683,
+          "win_rate_pct": 67.62,
+          "total_profit_units": -48.31,
+          "roi_pct": -4.78,
+          "roi_ci_95": {
+            "ci_low": -8.93,
+            "ci_high": -0.47,
+            "contains_zero": false
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 796,
+          "wins": 578,
+          "win_rate_pct": 72.61,
+          "total_profit_units": -20.7,
+          "roi_pct": -2.6,
+          "roi_ci_95": {
+            "ci_low": -6.9,
+            "ci_high": 1.49,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 604,
+          "wins": 468,
+          "win_rate_pct": 77.48,
+          "total_profit_units": -3.68,
+          "roi_pct": -0.61,
+          "roi_ci_95": {
+            "ci_low": -5.11,
+            "ci_high": 3.9,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 460,
+          "wins": 368,
+          "win_rate_pct": 80.0,
+          "total_profit_units": -8.61,
+          "roi_pct": -1.87,
+          "roi_ci_95": {
+            "ci_low": -6.59,
+            "ci_high": 2.81,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 891,
+          "wins": 459,
+          "win_rate_pct": 51.52,
+          "total_profit_units": -57.74,
+          "roi_pct": -6.48,
+          "roi_ci_95": {
+            "ci_low": -14.21,
+            "ci_high": 1.9,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 220,
+          "wins": 106,
+          "win_rate_pct": 48.18,
+          "total_profit_units": -11.69,
+          "roi_pct": -5.31,
+          "roi_ci_95": {
+            "ci_low": -22.35,
+            "ci_high": 12.3,
+            "contains_zero": true
+          },
+          "sample_confidence": "Trung bình"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 20,
+          "wins": 9,
+          "win_rate_pct": 45.0,
+          "total_profit_units": -2.05,
+          "roi_pct": -10.25,
+          "roi_ci_95": {
+            "ci_low": -54.4,
+            "ci_high": 36.86,
+            "contains_zero": true
+          },
+          "sample_confidence": "Rất thấp (n<30 — gần như chắc chắn là nhiễu, KHÔNG dùng để kết luận)"
+        }
+      ]
+    },
+    "RandomForest_tuned": {
+      "model": "RandomForest_tuned",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 1023,
+          "wins": 697,
+          "win_rate_pct": 68.13,
+          "total_profit_units": -32.17,
+          "roi_pct": -3.14,
+          "roi_ci_95": {
+            "ci_low": -7.43,
+            "ci_high": 1.16,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 836,
+          "wins": 604,
+          "win_rate_pct": 72.25,
+          "total_profit_units": -13.06,
+          "roi_pct": -1.56,
+          "roi_ci_95": {
+            "ci_low": -5.83,
+            "ci_high": 2.82,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 571,
+          "wins": 436,
+          "win_rate_pct": 76.36,
+          "total_profit_units": -13.83,
+          "roi_pct": -2.42,
+          "roi_ci_95": {
+            "ci_low": -7.16,
+            "ci_high": 2.16,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 446,
+          "wins": 358,
+          "win_rate_pct": 80.27,
+          "total_profit_units": -6.37,
+          "roi_pct": -1.43,
+          "roi_ci_95": {
+            "ci_low": -6.14,
+            "ci_high": 3.04,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 963,
+          "wins": 454,
+          "win_rate_pct": 47.14,
+          "total_profit_units": -69.85,
+          "roi_pct": -7.25,
+          "roi_ci_95": {
+            "ci_low": -15.0,
+            "ci_high": 1.13,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 253,
+          "wins": 88,
+          "win_rate_pct": 34.78,
+          "total_profit_units": -34.57,
+          "roi_pct": -13.66,
+          "roi_ci_95": {
+            "ci_low": -32.28,
+            "ci_high": 8.11,
+            "contains_zero": true
+          },
+          "sample_confidence": "Trung bình"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 51,
+          "wins": 14,
+          "win_rate_pct": 27.45,
+          "total_profit_units": -16.76,
+          "roi_pct": -32.86,
+          "roi_ci_95": {
+            "ci_low": -64.04,
+            "ci_high": 3.43,
+            "contains_zero": true
+          },
+          "sample_confidence": "Thấp (n<100 — nên thận trọng khi diễn giải)"
+        }
+      ]
+    },
+    "CatBoost_baseline": {
+      "model": "CatBoost_baseline",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 984,
+          "wins": 678,
+          "win_rate_pct": 68.9,
+          "total_profit_units": -24.63,
+          "roi_pct": -2.5,
+          "roi_ci_95": {
+            "ci_low": -6.79,
+            "ci_high": 1.89,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 800,
+          "wins": 586,
+          "win_rate_pct": 73.25,
+          "total_profit_units": -4.87,
+          "roi_pct": -0.61,
+          "roi_ci_95": {
+            "ci_low": -5.0,
+            "ci_high": 3.56,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 652,
+          "wins": 502,
+          "win_rate_pct": 76.99,
+          "total_profit_units": 7.15,
+          "roi_pct": 1.1,
+          "roi_ci_95": {
+            "ci_low": -3.21,
+            "ci_high": 5.21,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 509,
+          "wins": 401,
+          "win_rate_pct": 78.78,
+          "total_profit_units": -3.25,
+          "roi_pct": -0.64,
+          "roi_ci_95": {
+            "ci_low": -5.27,
+            "ci_high": 4.17,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 914,
+          "wins": 493,
+          "win_rate_pct": 53.94,
+          "total_profit_units": -29.77,
+          "roi_pct": -3.26,
+          "roi_ci_95": {
+            "ci_low": -10.86,
+            "ci_high": 4.71,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 352,
+          "wins": 201,
+          "win_rate_pct": 57.1,
+          "total_profit_units": 4.26,
+          "roi_pct": 1.21,
+          "roi_ci_95": {
+            "ci_low": -9.43,
+            "ci_high": 12.12,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 87,
+          "wins": 52,
+          "win_rate_pct": 59.77,
+          "total_profit_units": 13.91,
+          "roi_pct": 15.99,
+          "roi_ci_95": {
+            "ci_low": -6.25,
+            "ci_high": 38.6,
+            "contains_zero": true
+          },
+          "sample_confidence": "Thấp (n<100 — nên thận trọng khi diễn giải)"
+        }
+      ]
+    },
+    "LightGBM_baseline": {
+      "model": "LightGBM_baseline",
+      "skipped": false,
+      "strategies": [
+        {
+          "strategy": "Flat (threshold=0.5)",
+          "threshold": 0.5,
+          "n_bets": 982,
+          "wins": 671,
+          "win_rate_pct": 68.33,
+          "total_profit_units": -30.14,
+          "roi_pct": -3.07,
+          "roi_ci_95": {
+            "ci_low": -7.5,
+            "ci_high": 1.28,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.55)",
+          "threshold": 0.55,
+          "n_bets": 810,
+          "wins": 586,
+          "win_rate_pct": 72.35,
+          "total_profit_units": -10.09,
+          "roi_pct": -1.25,
+          "roi_ci_95": {
+            "ci_low": -5.65,
+            "ci_high": 3.14,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.6)",
+          "threshold": 0.6,
+          "n_bets": 644,
+          "wins": 486,
+          "win_rate_pct": 75.47,
+          "total_profit_units": -6.5,
+          "roi_pct": -1.01,
+          "roi_ci_95": {
+            "ci_low": -5.74,
+            "ci_high": 3.37,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Flat (threshold=0.65)",
+          "threshold": 0.65,
+          "n_bets": 505,
+          "wins": 393,
+          "win_rate_pct": 77.82,
+          "total_profit_units": -9.08,
+          "roi_pct": -1.8,
+          "roi_ci_95": {
+            "ci_low": -6.65,
+            "ci_high": 2.91,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.0, de-vig)",
+          "n_bets": 829,
+          "wins": 449,
+          "win_rate_pct": 54.16,
+          "total_profit_units": -47.55,
+          "roi_pct": -5.74,
+          "roi_ci_95": {
+            "ci_low": -13.28,
+            "ci_high": 2.0,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.05, de-vig)",
+          "n_bets": 354,
+          "wins": 187,
+          "win_rate_pct": 52.82,
+          "total_profit_units": -28.55,
+          "roi_pct": -8.06,
+          "roi_ci_95": {
+            "ci_low": -18.37,
+            "ci_high": 2.65,
+            "contains_zero": true
+          },
+          "sample_confidence": "Đủ lớn"
+        },
+        {
+          "strategy": "Value Betting (margin=0.1, de-vig)",
+          "n_bets": 108,
+          "wins": 51,
+          "win_rate_pct": 47.22,
+          "total_profit_units": 0.73,
+          "roi_pct": 0.68,
+          "roi_ci_95": {
+            "ci_low": -20.98,
+            "ci_high": 21.85,
+            "contains_zero": true
+          },
+          "sample_confidence": "Trung bình"
+        }
+      ]
+    }
+  },
+  "skipped_models": {},
+  "primary_model": "CatBoost_tuned",
+  "primary_model_note": "Model đầu tàu được CỐ ĐỊNH là CatBoost_tuned (model chính của toàn bộ đề tài, chọn theo AUC/overfitting-gap từ trước) — KHÔNG chọn theo ROI cao nhất trên test set để tránh data snooping (42 phép so sánh 6 model × 7 chiến lược gần như chắc chắn có 1 kết quả \"đẹp\" do may rủi).",
+  "primary_model_flat_roi_pct": -3.99,
+  "roi_by_period": [
+    {
+      "period": "2025Q1",
+      "n_bets": 313,
+      "win_rate_pct": 65.81,
+      "roi_pct": -4.31,
+      "roi_ci_95": {
+        "ci_low": -12.36,
+        "ci_high": 3.76,
+        "contains_zero": true
+      },
+      "sample_confidence": "Đủ lớn"
+    },
+    {
+      "period": "2025Q2",
+      "n_bets": 324,
+      "win_rate_pct": 68.21,
+      "roi_pct": -4.91,
+      "roi_ci_95": {
+        "ci_low": -12.71,
+        "ci_high": 2.38,
+        "contains_zero": true
+      },
+      "sample_confidence": "Đủ lớn"
+    },
+    {
+      "period": "2025Q3",
+      "n_bets": 277,
+      "win_rate_pct": 67.15,
+      "roi_pct": -4.07,
+      "roi_ci_95": {
+        "ci_low": -12.38,
+        "ci_high": 4.18,
+        "contains_zero": true
+      },
+      "sample_confidence": "Trung bình"
+    },
+    {
+      "period": "2025Q4",
+      "n_bets": 149,
+      "win_rate_pct": 67.11,
+      "roi_pct": -1.2,
+      "roi_ci_95": {
+        "ci_low": -12.82,
+        "ci_high": 10.8,
+        "contains_zero": true
+      },
+      "sample_confidence": "Trung bình"
+    }
+  ],
+  "roi_stability_note": "0/4 quý có ROI dương"
+}

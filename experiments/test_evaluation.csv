@@ -1,0 +1,11 @@
+,accuracy,auc,f1,log_loss,brier_score,note
+CatBoost_baseline,0.6819,0.75,0.686,0.5909,0.2029,
+LightGBM_baseline,0.6802,0.7479,0.6822,0.5936,0.204,
+XGBoost_baseline,0.6626,0.7246,0.6653,0.6311,0.2167,
+RandomForest_baseline,0.6777,0.7436,0.6765,0.5969,0.2054,
+CatBoost_tuned,0.687,0.7557,0.6909,0.5854,0.2006,
+LightGBM_tuned,0.6843,0.7542,0.685,0.5863,0.2011,
+XGBoost_tuned,0.6846,0.7554,0.6865,0.5851,0.2007,
+RandomForest_tuned,0.6836,0.753,0.6854,0.5875,0.2016,
+Baseline_HigherRank,0.6504,0.6951,0.6514,0.9176,0.2645,Evaluated on 28014/32168 rows
+Baseline_FollowOdds,0.678,0.739,0.6744,0.5994,0.2068,Evaluated on 2006/32168 rows with valid odds

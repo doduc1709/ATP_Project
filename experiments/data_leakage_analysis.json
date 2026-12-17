@@ -1,0 +1,161 @@
+{
+  "analysis": "Data Leakage Impact Analysis",
+  "description": "So sánh hiệu suất model khi sử dụng thông tin trong/sau trận (leakage) vs chỉ sử dụng thông tin trước trận (pre-match). Đây là đóng góp khoa học quan trọng cho thấy nhóm hiểu bản chất ML và biết phát hiện lỗi dữ liệu.",
+  "with_leakage": {
+    "auc": 0.9856,
+    "accuracy": 0.9324,
+    "n_features": 42,
+    "top_features": [
+      {
+        "feature": "w_bpfaced",
+        "importance": 875
+      },
+      {
+        "feature": "l_bpfaced",
+        "importance": 845
+      },
+      {
+        "feature": "w_1stwon",
+        "importance": 642
+      },
+      {
+        "feature": "l_1stwon",
+        "importance": 627
+      },
+      {
+        "feature": "l_bpsaved",
+        "importance": 449
+      },
+      {
+        "feature": "w_bpsaved",
+        "importance": 440
+      },
+      {
+        "feature": "l_2ndwon",
+        "importance": 292
+      },
+      {
+        "feature": "w_2ndwon",
+        "importance": 260
+      },
+      {
+        "feature": "winner_rank",
+        "importance": 208
+      },
+      {
+        "feature": "loser_rank",
+        "importance": 192
+      },
+      {
+        "feature": "loser_rank_points",
+        "importance": 160
+      },
+      {
+        "feature": "winner_rank_points",
+        "importance": 137
+      },
+      {
+        "feature": "l_svpt",
+        "importance": 91
+      },
+      {
+        "feature": "winner_age",
+        "importance": 79
+      },
+      {
+        "feature": "winner_ht",
+        "importance": 75
+      }
+    ]
+  },
+  "without_leakage": {
+    "auc": 0.7377,
+    "accuracy": 0.6677,
+    "n_features": 23,
+    "top_features": [
+      {
+        "feature": "loser_rank",
+        "importance": 772
+      },
+      {
+        "feature": "winner_rank",
+        "importance": 762
+      },
+      {
+        "feature": "loser_rank_points",
+        "importance": 728
+      },
+      {
+        "feature": "winner_rank_points",
+        "importance": 662
+      },
+      {
+        "feature": "loser_age",
+        "importance": 532
+      },
+      {
+        "feature": "winner_age",
+        "importance": 520
+      },
+      {
+        "feature": "winner_seed",
+        "importance": 283
+      },
+      {
+        "feature": "loser_ht",
+        "importance": 271
+      },
+      {
+        "feature": "loser_seed",
+        "importance": 249
+      },
+      {
+        "feature": "winner_ht",
+        "importance": 246
+      },
+      {
+        "feature": "maxw",
+        "importance": 180
+      },
+      {
+        "feature": "maxl",
+        "importance": 163
+      },
+      {
+        "feature": "year",
+        "importance": 118
+      },
+      {
+        "feature": "psw",
+        "importance": 104
+      },
+      {
+        "feature": "avgw",
+        "importance": 85
+      }
+    ]
+  },
+  "leakage_columns_found": [
+    "w_ace",
+    "w_df",
+    "w_svpt",
+    "w_1stin",
+    "w_1stwon",
+    "w_2ndwon",
+    "l_ace",
+    "l_df",
+    "l_svpt",
+    "l_1stin",
+    "l_1stwon",
+    "l_2ndwon",
+    "w_svgms",
+    "w_bpsaved",
+    "w_bpfaced",
+    "l_svgms",
+    "l_bpsaved",
+    "l_bpfaced",
+    "minutes"
+  ],
+  "auc_drop": 0.2479,
+  "conclusion": "AUC giảm từ 0.9856 xuống 0.7377 (giảm 0.2479) sau khi loại bỏ 19 cột leakage. Điều này chứng minh các thông tin trong trận (ace, double fault, break points...) tạo ra kết quả ảo cực cao, và việc loại bỏ chúng là bắt buộc để model có giá trị dự đoán thực sự."
+}

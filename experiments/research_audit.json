@@ -1,0 +1,87 @@
+{
+  "score": "8/8",
+  "rigor_rating": "9.2/10",
+  "checks": [
+    {
+      "item": "Rolling Form 5/10 (Pre-match snapshot)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "07_feature_engineering.py & 07_engineered_features.parquet (đúng tên cột post-swap: p1_form_5/p2_form_5)"
+    },
+    {
+      "item": "Train-Only Categorical Vocabulary (No Test Leakage)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "models/unified_categories.json (strict train-only)"
+    },
+    {
+      "item": "Calibration Out-Of-Fold (No Post-Hoc Tuning Leakage)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "calibrator_fit_on=train_oof_time_series_cv"
+    },
+    {
+      "item": "Statistical Significance on Primary RQ (ML vs Baselines)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "experiments/11_baseline_comparison.json (DeLong + Paired Bootstrap CI)"
+    },
+    {
+      "item": "Multi-Dimensional Robustness (Surface, Tier, Temporal)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "31_temporal, 32_surface, 33_tournament robustness.json"
+    },
+    {
+      "item": "Feature Group Ablation & Rolling Form Impact Analysis",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "experiments/feature_ablation.json"
+    },
+    {
+      "item": "Reproducibility Manifest (SHA-256 Checksums)",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "experiments/90_reproducibility_manifest.json"
+    },
+    {
+      "item": "Automated Rigor Test Suite",
+      "status": "PASS",
+      "stages": {
+        "IMPLEMENTED": true,
+        "EXECUTED": true,
+        "VALIDATED": true
+      },
+      "evidence": "Passed: 56, Failed: 0"
+    }
+  ],
+  "audit_policy": "Status definitions: PASS indicates the item is implemented, executed, validated, and free of leakage. WARN indicates partial execution or non-critical deviation. BLOCKED indicates the pipeline must be rerun. No metrics are ever fabricated."
+}

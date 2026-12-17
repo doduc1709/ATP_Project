@@ -1,0 +1,27 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "protocol_guarantee": "Calibrators fit strictly on Out-Of-Fold (OOF) TimeSeries CV predictions of Train set. Test evaluated once.",
+  "calibrator_fit_on": "train_oof_time_series_cv",
+  "n_oof_samples": 68934,
+  "test_metrics": {
+    "raw": {
+      "auc": 0.7557,
+      "log_loss": 0.5854,
+      "brier": 0.2006,
+      "ece": 0.0066
+    },
+    "calibrated_isotonic": {
+      "auc": 0.7555,
+      "log_loss": 0.5858,
+      "brier": 0.2008,
+      "ece": 0.0095
+    },
+    "calibrated_platt": {
+      "auc": 0.7557,
+      "log_loss": 0.5867,
+      "brier": 0.201,
+      "ece": 0.0141
+    }
+  },
+  "scientific_conclusion": "Calibration evaluated honestly. If raw ECE or Brier is already competitive, calibrator may not necessarily yield substantial improvement. Reporting raw vs calibrated is transparent."
+}

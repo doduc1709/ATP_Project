@@ -1,0 +1,25 @@
+{
+  "project": "ATP_Prediction_Project_Research_Rigor",
+  "protocol_version": "2.0",
+  "generated_at_utc": "2026-09-22T16:35:36.574867+00:00",
+  "random_seed": 42,
+  "temporal_protocol": {
+    "train_period": "tourney_date < 20240101",
+    "validation_period": "20240101 <= tourney_date < 20250101",
+    "test_period": "tourney_date >= 20250101"
+  },
+  "artifact_hashes_sha256": {
+    "data/processed/05_clean_data.parquet": "55b4209f37ac82d53940f3fbc3ef11b1d354f164b4f21bc3c82499dce6198da9",
+    "data/features/07_engineered_features.parquet": "66c781c971749bd4f742133c8fc6b8258ca0b16dbdbe88325bf6051005472b03",
+    "data/features/08_selected_features.parquet": "fc012a4a158e376c0774863331c0136d2180ddcca5fb93a677a44cca87d1f891",
+    "data/features/train_set.parquet": "d61aceee0654666f71614d0afbb04045eb214627867ddb8750290ad679713ca0",
+    "data/features/val_set.parquet": "f08c8d4a97d7bf84e269998493776dfaa32eff5909560424fe2a2954b569e1b1",
+    "data/features/test_set.parquet": "36b0160e62def188a0537f672639a71918b16958c349381e9d575d1e92693350",
+    "models/unified_categories.json": "984a544b31f0c4fd1fa27ee966d29b02dab8ed87bba843cdaf87562d1d15a7e2",
+    "models/tuned/CatBoost_tuned.joblib": "6b992fda32b85713a89716bea5baa157b919c3a8d0248310f07793c75c693b08",
+    "models/tuned/LightGBM_tuned.joblib": "a356978e899f3a2f37ee8031f73819cdeec175723ca6294084c5fc6cba60e087",
+    "models/tuned/XGBoost_tuned.joblib": "3821d790171cc4d3ba921c36a5c9f5db231aacb1d72d0587d5cd7616e96c67a1",
+    "models/tuned/RandomForest_tuned.joblib": "30ad065bbe18cd1b61aab4f5d5526d26d5c68cf8d2b8f10154085446685c1be5"
+  },
+  "verification_command": "pytest tests/test_research_rigor.py"
+}

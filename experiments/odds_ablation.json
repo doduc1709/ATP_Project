@@ -1,0 +1,82 @@
+{
+  "odds_columns": [
+    "p1_max_odds",
+    "p2_max_odds",
+    "p1_avg_odds",
+    "p2_avg_odds",
+    "max_odds_implied_prob_diff",
+    "avg_odds_implied_prob_diff"
+  ],
+  "odds_provenance": "p1/p2_max_odds, p1/p2_avg_odds: tổng hợp (max/trung bình) odds thị trường từ nhiều nhà cái trong file gốc, gán lại theo p1/p2 sau hoán đổi ngẫu nhiên. *_implied_prob_diff: chênh lệch 1/odds giữa 2 player (implied probability THÔ, CHƯA de-vig — de-vig chỉ áp dụng trong 17_backtest_roi.py cho backtest).",
+  "odds_coverage_train_pct": 7.78,
+  "odds_coverage_note": "Độ phủ odds thấp (~6-10% tuỳ tập) — các trận không có odds được model (CatBoost, xử lý NaN native) coi là missing, KHÔNG bị loại hay impute giả.",
+  "with_odds": {
+    "val": {
+      "auc": 0.7548,
+      "brier": 0.2009,
+      "log_loss": 0.5855
+    },
+    "test": {
+      "auc": 0.7521,
+      "brier": 0.2021,
+      "log_loss": 0.5888
+    }
+  },
+  "without_odds": {
+    "val": {
+      "auc": 0.7544,
+      "brier": 0.2011,
+      "log_loss": 0.5859
+    },
+    "test": {
+      "auc": 0.7517,
+      "brier": 0.2022,
+      "log_loss": 0.5891
+    }
+  },
+  "test_auc_delta_with_minus_without": 0.0004,
+  "subset_with_odds_only": {
+    "with_odds_model": {
+      "n_matches": 2016,
+      "auc": 0.7371,
+      "brier": 0.209,
+      "log_loss": 0.6069
+    },
+    "without_odds_model": {
+      "n_matches": 2016,
+      "auc": 0.7329,
+      "brier": 0.2107,
+      "log_loss": 0.6106
+    },
+    "auc_delta_with_minus_without": 0.0042,
+    "significance": {
+      "delong_test": {
+        "auc_a": 0.7371,
+        "auc_b": 0.7329,
+        "diff": 0.0042,
+        "z_score": 2.476,
+        "p_value": 0.013287,
+        "p_value_floored": false,
+        "p_value_display": "0.013287",
+        "significant_at_0.05": true
+      },
+      "bootstrap_ci_with_odds": {
+        "point_estimate": 0.7371,
+        "ci_lower_95": 0.7148,
+        "ci_upper_95": 0.758,
+        "std": 0.0111,
+        "n_bootstrap": 1000
+      },
+      "bootstrap_ci_without_odds": {
+        "point_estimate": 0.7329,
+        "ci_lower_95": 0.7101,
+        "ci_upper_95": 0.754,
+        "std": 0.0112,
+        "n_bootstrap": 1000
+      },
+      "interpretation": "DeLong p=0.013287 — CÓ ý nghĩa thống kê (p<0.05): có bằng chứng odds giúp ích thật trên nhóm trận có odds, dù hiệu ứng nhỏ."
+    },
+    "note": "Đánh giá CHỈ trên tập con test set thực sự CÓ odds (~8% số trận) — trả lời câu hỏi 'trong số trận CÓ odds, dùng odds có ích không?', không bị pha loãng bởi phần lớn trận không có odds như so sánh ở trên (test_auc_delta_with_minus_without, đo trên 100% test set). XEM `significance` trước khi kết luận — chênh lệch điểm (point estimate) một mình KHÔNG đủ để khẳng định odds có ích với cỡ mẫu nhỏ."
+  },
+  "methodology_note": "So sánh này CHỈ nhằm đo mức đóng góp của feature odds vào hiệu năng — KHÔNG dùng kết quả trên để chọn model production (primary_model vẫn cố định là CatBoost_tuned, xem src/utils/model_registry.py). Có 2 góc nhìn: (1) trên TOÀN BỘ test set — phản ánh đúng thực tế production nơi phần lớn trận không có odds; (2) chỉ trên tập con CÓ odds (subset_with_odds_only) — phản ánh đúng giá trị biên của odds khi nó thực sự tồn tại, không bị pha loãng bởi cỡ mẫu."
+}

@@ -1,0 +1,35 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "protocol": "expanding_window_quarterly",
+  "max_periods": 4,
+  "results": [
+    {
+      "period": "2025Q1",
+      "n_test": 7324,
+      "auc": 0.7495,
+      "log_loss": 0.5896,
+      "brier": 0.2028
+    },
+    {
+      "period": "2025Q2",
+      "n_test": 8741,
+      "auc": 0.7466,
+      "log_loss": 0.5924,
+      "brier": 0.2038
+    },
+    {
+      "period": "2025Q3",
+      "n_test": 9851,
+      "auc": 0.7632,
+      "log_loss": 0.578,
+      "brier": 0.1977
+    },
+    {
+      "period": "2025Q4",
+      "n_test": 6252,
+      "auc": 0.7657,
+      "log_loss": 0.5768,
+      "brier": 0.1969
+    }
+  ]
+}

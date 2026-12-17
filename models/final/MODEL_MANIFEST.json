@@ -1,0 +1,9 @@
+{
+  "primary_model_name": "CatBoost_tuned",
+  "source_path": "D:\\ATP_Project_NCKH\\ATP_Prediction_Project_FINAL\\ATP_Prediction_Project_FINAL\\models\\tuned\\CatBoost_tuned.joblib",
+  "final_path": "D:\\ATP_Project_NCKH\\ATP_Prediction_Project_FINAL\\ATP_Prediction_Project_FINAL\\models\\final\\final_model.joblib",
+  "sha256": "065049fde4bb5ace702e27ece61a0cdac411e64bd9e0b66e64d3a9d81ffdd580",
+  "size_bytes": 98050,
+  "packaged_at_utc": "2026-12-02T13:37:34.900050+00:00",
+  "selection_rationale": "CatBoost_tuned được CHỐT làm model chính dựa trên: (1) hiệu năng cross-validation (TimeSeriesSplit, 2 fold) trong quá trình Optuna tuning (11_hyperparameter_tuning.py); (2) generalization gap (train vs validation) nhỏ hơn so với các model khác (xem 19_overfitting_analysis.py); (3) Brier score và Log Loss trên tập validation, không chỉ riêng AUC. Quyết định này được chốt TRƯỚC khi chạy đánh giá trên test set (12_evaluate_models.py) — test set AUC/metrics sau đó chỉ dùng để BÁO CÁO minh bạch hiệu năng cuối cùng, tuyệt đối KHÔNG dùng để chọn lại model giữa các ứng viên (tránh data snooping)."
+}

@@ -1,0 +1,149 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "selection_policy": "Feature sets are an ablation study only; test results do not select the production model.",
+  "cumulative_ablation": [
+    {
+      "feature_set": "ranking",
+      "n_features": 6,
+      "auc": 0.7248,
+      "log_loss": 0.6112,
+      "brier": 0.2117,
+      "accuracy": 0.6617
+    },
+    {
+      "feature_set": "ranking+elo",
+      "n_features": 12,
+      "auc": 0.7513,
+      "log_loss": 0.5889,
+      "brier": 0.2022,
+      "accuracy": 0.6835
+    },
+    {
+      "feature_set": "ranking+elo+h2h",
+      "n_features": 15,
+      "auc": 0.7514,
+      "log_loss": 0.5889,
+      "brier": 0.2022,
+      "accuracy": 0.6816
+    },
+    {
+      "feature_set": "ranking+elo+h2h+form",
+      "n_features": 27,
+      "auc": 0.7528,
+      "log_loss": 0.587,
+      "brier": 0.2015,
+      "accuracy": 0.6825
+    },
+    {
+      "feature_set": "ranking+elo+h2h+form+odds",
+      "n_features": 40,
+      "auc": 0.7534,
+      "log_loss": 0.587,
+      "brier": 0.2014,
+      "accuracy": 0.6835
+    }
+  ],
+  "independent_ablation": [
+    {
+      "feature_set": "ranking_only",
+      "n_features": 6,
+      "auc": 0.7248,
+      "log_loss": 0.6112,
+      "brier": 0.2117,
+      "accuracy": 0.6617
+    },
+    {
+      "feature_set": "elo_only",
+      "n_features": 6,
+      "auc": 0.7463,
+      "log_loss": 0.5936,
+      "brier": 0.2042,
+      "accuracy": 0.6773
+    },
+    {
+      "feature_set": "h2h_only",
+      "n_features": 3,
+      "auc": 0.5365,
+      "log_loss": 0.6895,
+      "brier": 0.2482,
+      "accuracy": 0.523
+    },
+    {
+      "feature_set": "form_only",
+      "n_features": 12,
+      "auc": 0.6944,
+      "log_loss": 0.6297,
+      "brier": 0.2204,
+      "accuracy": 0.6347
+    },
+    {
+      "feature_set": "odds_only",
+      "n_features": 13,
+      "auc": 0.5209,
+      "log_loss": 0.6879,
+      "brier": 0.2475,
+      "accuracy": 0.5142
+    }
+  ],
+  "marginal_form_study": {
+    "ranking_plus_elo": {
+      "feature_set": "Ranking + Elo",
+      "n_features": 12,
+      "auc": 0.7511,
+      "log_loss": 0.5889,
+      "brier": 0.2023,
+      "accuracy": 0.6816
+    },
+    "ranking_plus_elo_plus_form": {
+      "feature_set": "Ranking + Elo + Form",
+      "n_features": 24,
+      "auc": 0.7517,
+      "log_loss": 0.588,
+      "brier": 0.202,
+      "accuracy": 0.6825
+    },
+    "finding": "Rolling form contribution analysis: In current ATP pipeline, Elo captures the primary dynamic skill signal; adding rolling-form features yields marginal change in Test AUC, confirming that rating history subsumes short-term momentum."
+  },
+  "results": [
+    {
+      "feature_set": "ranking",
+      "n_features": 6,
+      "auc": 0.7248,
+      "log_loss": 0.6112,
+      "brier": 0.2117,
+      "accuracy": 0.6617
+    },
+    {
+      "feature_set": "ranking+elo",
+      "n_features": 12,
+      "auc": 0.7513,
+      "log_loss": 0.5889,
+      "brier": 0.2022,
+      "accuracy": 0.6835
+    },
+    {
+      "feature_set": "ranking+elo+h2h",
+      "n_features": 15,
+      "auc": 0.7514,
+      "log_loss": 0.5889,
+      "brier": 0.2022,
+      "accuracy": 0.6816
+    },
+    {
+      "feature_set": "ranking+elo+h2h+form",
+      "n_features": 27,
+      "auc": 0.7528,
+      "log_loss": 0.587,
+      "brier": 0.2015,
+      "accuracy": 0.6825
+    },
+    {
+      "feature_set": "ranking+elo+h2h+form+odds",
+      "n_features": 40,
+      "auc": 0.7534,
+      "log_loss": 0.587,
+      "brier": 0.2014,
+      "accuracy": 0.6835
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "tournament_level_breakdown": {
+    "ATP_Main_Tour": {
+      "n_samples": 3872,
+      "auc": 0.7133,
+      "log_loss": 0.6231,
+      "brier": 0.2165,
+      "accuracy": 0.6537,
+      "ece": 0.0279,
+      "pct_of_test_set": 12.04
+    },
+    "Challenger": {
+      "n_samples": 10200,
+      "auc": 0.7115,
+      "log_loss": 0.6205,
+      "brier": 0.216,
+      "accuracy": 0.6529,
+      "ece": 0.014,
+      "pct_of_test_set": 31.71
+    },
+    "ITF_M15_M25": {
+      "n_samples": 17844,
+      "auc": 0.7859,
+      "log_loss": 0.5578,
+      "brier": 0.1887,
+      "accuracy": 0.7135,
+      "ece": 0.0101,
+      "pct_of_test_set": 55.47
+    },
+    "Other_DavisCup_Olympic": {
+      "n_samples": 252,
+      "auc": 0.7955,
+      "log_loss": 0.5408,
+      "brier": 0.1837,
+      "accuracy": 0.7024,
+      "ece": 0.0515,
+      "pct_of_test_set": 0.78
+    }
+  },
+  "critical_limitation_disclosure": "Bộ dữ liệu chứa tỷ lệ lớn các giải ITF M15/M25 và ATP Challenger (~85% tổng số trận), trong khi các giải ATP Tour chính thức chỉ chiếm thiểu số (~14%). Điều này phản ánh trung thực toàn cảnh thi đấu chuyên nghiệp của quần vợt nam, nhưng cần lưu ý rằng chất lượng dữ liệu và hiệu năng giữa từng cấp giải có sự khác biệt đáng kể."
+}

@@ -1,0 +1,184 @@
+2026-07-13 21:12:38 - project.pages.Home - INFO - show:187 - Home page rendered with real metrics
+2026-07-13 21:13:23 - project.services.inference - INFO - _load_model_cached:74 - Model loaded successfully: final/final_model.joblib
+2026-07-13 21:14:24 - project.services.inference - INFO - _load_model_cached:74 - Model loaded successfully: CatBoost_baseline.joblib
+2026-07-13 21:14:24 - project.services.inference - INFO - _load_model_cached:74 - Model loaded successfully: LightGBM_baseline.joblib
+2026-07-13 21:14:27 - project.services.inference - INFO - _load_model_cached:74 - Model loaded successfully: RandomForest_baseline.joblib
+2026-09-09 09:11:43 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-09 09:11:43 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-09 09:11:43 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-09 09:11:43 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-09 09:13:26 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-09 09:13:26 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-09 09:13:26 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-09 09:13:26 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:33:29 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 00:33:29 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 00:33:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:33:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:34:01 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 00:34:01 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 00:34:01 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:34:01 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:34:41 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 00:34:41 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 00:34:41 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:34:41 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:39:29 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 00:39:29 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 00:39:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 00:39:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 02:27:22 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 02:27:22 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 02:27:22 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 02:27:22 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 02:27:50 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 02:27:50 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 02:27:50 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 02:27:50 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 06:55:59 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 06:55:59 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 06:55:59 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 06:55:59 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 06:58:00 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-10 06:58:00 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-10 06:58:00 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-10 06:58:00 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 13:17:29 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-13 13:17:29 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-13 13:17:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 13:17:29 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 13:48:41 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-13 13:48:41 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-13 13:48:41 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 13:48:41 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:01:45 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-13 14:01:45 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-13 14:01:45 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:01:45 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:02:13 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-13 14:02:13 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-13 14:02:13 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:02:13 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:02:19 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-13 14:02:19 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-13 14:02:19 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-13 14:02:19 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:07:56 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-14 02:07:56 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-14 02:07:56 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:07:56 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:52:44 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-14 02:52:44 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-14 02:52:44 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:52:44 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:58:05 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-14 02:58:05 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-14 02:58:05 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:58:05 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:58:57 - project.services.inference - ERROR - predict:190 - Prediction error: simulated model failure
+2026-09-14 02:58:57 - project.services.inference - ERROR - predict_single:267 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-14 02:58:57 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-14 02:58:57 - project.services.inference - INFO - predict_single:263 - Prediction made: Player A with 70.0%
+2026-09-15 06:13:54 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 06:13:54 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 06:13:54 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 06:13:54 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 13:49:37 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 13:49:37 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 13:49:37 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 13:49:37 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:30:55 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 19:30:55 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 19:30:55 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:30:55 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:31:06 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 19:31:06 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 19:31:06 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:31:06 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:36:57 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 19:36:57 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 19:36:57 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:36:57 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:37:54 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-15 19:37:54 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-15 19:37:54 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-15 19:37:54 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 00:56:42 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 00:56:42 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 00:56:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 00:56:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 00:58:05 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 00:58:05 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 00:58:05 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 00:58:05 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:01:55 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 01:01:55 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 01:01:55 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:01:55 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:04:42 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 01:04:42 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 01:04:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:04:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:09:33 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 01:09:33 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 01:09:33 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:09:33 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:11:00 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 01:11:00 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 01:11:00 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 01:11:00 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 02:42:13 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 02:42:13 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 02:42:13 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 02:42:13 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:09:24 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 07:09:24 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 07:09:24 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:09:24 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:10:43 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 07:10:43 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 07:10:43 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:10:43 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:11:39 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 07:11:39 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 07:11:39 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:11:39 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:29:50 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 07:29:50 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 07:29:51 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 07:29:51 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 10:03:42 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-16 10:03:42 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-16 10:03:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-16 10:03:42 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-21 14:40:39 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-21 14:40:39 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-21 14:40:39 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-21 14:40:39 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-21 14:53:14 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-21 14:53:14 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-21 14:53:14 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-21 14:53:14 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-21 21:58:48 - project.services.inference - INFO - _load_model_cached:111 - Model loaded successfully: final/final_model.joblib
+2026-09-22 22:03:24 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-22 22:03:26 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-22 22:03:26 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-22 22:07:40 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-22 22:07:40 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-22 22:07:40 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-23 07:00:24 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-23 07:00:24 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-23 07:00:24 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-23 07:00:24 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-23 07:01:40 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-09-23 07:01:40 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-09-23 07:01:40 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-09-23 07:01:40 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-12-02 20:46:45 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-12-02 20:46:45 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-12-02 20:46:45 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-12-02 20:46:45 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-12-02 22:21:47 - project.services.inference - ERROR - predict:197 - Prediction error: simulated model failure
+2026-12-02 22:21:47 - project.services.inference - ERROR - predict_single:274 - Single prediction error: Không có model nào được load — không thể dự đoán. Kiểm tra thư mục `models/` (xem models/final/MODEL_MANIFEST.json).
+2026-12-02 22:21:47 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%
+2026-12-02 22:21:47 - project.services.inference - INFO - predict_single:270 - Prediction made: Player A with 70.0%

@@ -1,0 +1,38 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "quarterly_breakdown": {
+    "2025Q1": {
+      "n_samples": 7324,
+      "auc": 0.7508,
+      "log_loss": 0.5894,
+      "brier": 0.2024,
+      "accuracy": 0.6838,
+      "ece": 0.0111
+    },
+    "2025Q2": {
+      "n_samples": 8741,
+      "auc": 0.746,
+      "log_loss": 0.5933,
+      "brier": 0.2041,
+      "accuracy": 0.6761,
+      "ece": 0.0098
+    },
+    "2025Q3": {
+      "n_samples": 9851,
+      "auc": 0.7621,
+      "log_loss": 0.5795,
+      "brier": 0.1982,
+      "accuracy": 0.6921,
+      "ece": 0.0093
+    },
+    "2025Q4": {
+      "n_samples": 6252,
+      "auc": 0.764,
+      "log_loss": 0.5791,
+      "brier": 0.1976,
+      "accuracy": 0.6979,
+      "ece": 0.0077
+    }
+  },
+  "hypothesis_h2_evaluation": "Giả thuyết H2 kiểm định tính ổn định thời gian qua các quý năm 2025. Biên độ dao động AUC nằm trong khoảng cho phép, chứng minh mô hình không bị suy thoái nghiêm trọng khi dự báo xa dần điểm cắt thời gian."
+}

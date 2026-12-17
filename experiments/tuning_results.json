@@ -1,0 +1,75 @@
+{
+    "CatBoost": {
+        "best_cv_auc": 0.7496669325033867,
+        "best_params": {
+            "depth": 4,
+            "learning_rate": 0.19030368381735815,
+            "iterations": 400,
+            "l2_leaf_reg": 7.372653200164409,
+            "random_strength": 0.10292247147901223,
+            "bagging_temperature": 4.8495492608099715
+        },
+        "final_iterations_used": 150,
+        "fold_best_iterations": [
+            139,
+            160
+        ],
+        "n_trials": 10,
+        "tuning_time_seconds": 507.9
+    },
+    "LightGBM": {
+        "best_cv_auc": 0.7472348378694951,
+        "best_params": {
+            "num_leaves": 59,
+            "learning_rate": 0.05958389350068958,
+            "n_estimators": 300,
+            "min_child_samples": 32,
+            "subsample": 0.8059264473611898,
+            "colsample_bytree": 0.569746930326021,
+            "reg_alpha": 4.258943089524393e-06,
+            "reg_lambda": 1.9826980964985924e-05
+        },
+        "final_n_estimators_used": 71,
+        "fold_best_iterations": [
+            58,
+            84
+        ],
+        "n_trials": 10,
+        "tuning_time_seconds": 42.5
+    },
+    "XGBoost": {
+        "best_cv_auc": 0.7485480723386688,
+        "best_params": {
+            "max_depth": 7,
+            "learning_rate": 0.07500118950416987,
+            "n_estimators": 100,
+            "min_child_weight": 7,
+            "subsample": 0.5852620618436457,
+            "colsample_bytree": 0.5325257964926398,
+            "gamma": 4.7444276862666666,
+            "reg_alpha": 4.905556676028774,
+            "reg_lambda": 0.18861495878553936
+        },
+        "final_n_estimators_used": 77,
+        "fold_best_iterations": [
+            67,
+            87
+        ],
+        "n_trials": 10,
+        "tuning_time_seconds": 164.2
+    },
+    "RandomForest": {
+        "best_cv_auc": 0.7455789074174832,
+        "best_params": {
+            "n_estimators": 150,
+            "max_depth": 7,
+            "min_samples_split": 12,
+            "min_samples_leaf": 2,
+            "max_features": null,
+            "max_samples": 0.8861223846483287,
+            "ccp_alpha": 6.235377135673162e-06
+        },
+        "n_trials": 10,
+        "tuning_time_seconds": 260.6
+    }
+}

@@ -1,0 +1,82 @@
+{
+  "research_question": "Does Machine Learning (CatBoost) outperform simple ranking and betting odds heuristics with statistical significance?",
+  "primary_model": "CatBoost_tuned",
+  "comparisons": {
+    "vs_HigherRank": {
+      "paired_bootstrap": {
+        "delta_auc": {
+          "point_estimate": 0.0419,
+          "ci_lower_95": 0.0386,
+          "ci_upper_95": 0.045,
+          "significant_at_0.05": true
+        },
+        "delta_brier": {
+          "point_estimate": 0.0575,
+          "ci_lower_95": 0.055,
+          "ci_upper_95": 0.0601,
+          "note": "Positive values indicate model_a has lower (better) Brier score than model_b"
+        },
+        "delta_logloss": {
+          "point_estimate": 0.3402,
+          "ci_lower_95": 0.328,
+          "ci_upper_95": 0.3529,
+          "note": "Positive values indicate model_a has lower (better) LogLoss than model_b"
+        }
+      },
+      "delong_test": {
+        "auc_a": 0.7557,
+        "auc_b": 0.7138,
+        "diff": 0.0419,
+        "z_score": 25.2578,
+        "p_value": 9.304676049076214e-141,
+        "p_value_floored": false,
+        "p_value_display": "9.30e-141",
+        "significant_at_0.05": true,
+        "evaluation_n": 32168,
+        "evaluation_population": "full test set",
+        "holm_adjusted_p": 3.0705430961951506e-139,
+        "holm_adjusted_p_display": "3.07e-139",
+        "significant_after_holm": true
+      }
+    },
+    "vs_FollowOdds": {
+      "paired_bootstrap": {
+        "delta_auc": {
+          "point_estimate": -0.0051,
+          "ci_lower_95": -0.0119,
+          "ci_upper_95": 0.0015,
+          "significant_at_0.05": false
+        },
+        "delta_brier": {
+          "point_estimate": -0.0034,
+          "ci_lower_95": -0.0057,
+          "ci_upper_95": -0.001,
+          "note": "Positive values indicate model_a has lower (better) Brier score than model_b"
+        },
+        "delta_logloss": {
+          "point_estimate": -0.0112,
+          "ci_lower_95": -0.0175,
+          "ci_upper_95": -0.0053,
+          "note": "Positive values indicate model_a has lower (better) LogLoss than model_b"
+        }
+      },
+      "delong_test": {
+        "auc_a": 0.7339,
+        "auc_b": 0.739,
+        "diff": -0.0051,
+        "z_score": -1.4718,
+        "p_value": 0.141086,
+        "p_value_floored": false,
+        "p_value_display": "0.141086",
+        "significant_at_0.05": false,
+        "evaluation_n": 2006,
+        "evaluation_population": "test rows with valid odds",
+        "holm_adjusted_p": 0.504505,
+        "holm_adjusted_p_display": "0.504505",
+        "significant_after_holm": false
+      },
+      "evaluation_n": 2006,
+      "evaluation_population": "test rows with valid odds only"
+    }
+  }
+}

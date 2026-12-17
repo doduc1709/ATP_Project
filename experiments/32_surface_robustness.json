@@ -1,0 +1,38 @@
+{
+  "primary_model": "CatBoost_tuned",
+  "surface_breakdown": {
+    "Hard": {
+      "n_samples": 17173,
+      "auc": 0.7521,
+      "log_loss": 0.5892,
+      "brier": 0.2021,
+      "accuracy": 0.6861,
+      "ece": 0.01
+    },
+    "Clay": {
+      "n_samples": 14058,
+      "auc": 0.7632,
+      "log_loss": 0.578,
+      "brier": 0.1977,
+      "accuracy": 0.6907,
+      "ece": 0.0094
+    },
+    "Grass": {
+      "n_samples": 788,
+      "auc": 0.7083,
+      "log_loss": 0.6309,
+      "brier": 0.2192,
+      "accuracy": 0.6472,
+      "ece": 0.0481
+    },
+    "Carpet": {
+      "n_samples": 149,
+      "auc": 0.7283,
+      "log_loss": 0.608,
+      "brier": 0.2118,
+      "accuracy": 0.651,
+      "ece": 0.1086
+    }
+  },
+  "scientific_finding": "Hiệu năng mô hình được kiểm định phân tách theo từng mặt sân (đã chuẩn hóa chữ hoa/thường). Hard và Clay có kích thước mẫu lớn nhất và AUC ổn định. Grass có số lượng trận ít hơn, thể hiện tính biến thiên lớn hơn đúng đặc thù mùa giải sân cỏ ngắn."
+}

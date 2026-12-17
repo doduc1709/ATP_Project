@@ -1,0 +1,10 @@
+
+*.joblib
+*.pkl
+
+.venv/
+venv/
+__pycache__/
+.env
+*.joblib
+*.pkl
